@@ -1,0 +1,14 @@
+section + section {
+  scroll-margin-top: 6rem;
+}
+
+.profile-circle {
+  box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 576px) {
+  table.table > :not(caption) > * > * {
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+  }
+}
